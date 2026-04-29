@@ -1,0 +1,111 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff7fb;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  background: #ffb6c1;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 40px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: white;
+  color: #ff4d88;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: #fff;
+  padding: 15px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #ff4d88;
+  font-weight: bold;
+}
+
+/* SECTIONS */
+.section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  color: #ff4d88;
+}
+
+/* SERVICES */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  padding: 8px;
+  font-size: 18px;
+}
+
+/* GALLERY */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: #ffd6e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 250px;
+  margin: auto;
+  gap: 10px;
+}
+
+input, button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #ff4d88;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #ffe3ec;
+  margin-top: 30px;
+}
